@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains computational experiments involving neural networks for solving the Pennes bioheat equation. The notebooks explore the application of neural network-based approaches to the modeling of heat transfer in biological tissues.
+This repository contains computational experiments involving neural networks for solving the Pennes bioheat equation with a new approach for dimensionality reduction of neural network output focusing on physical regions of interest. The notebooks explore the application of neural network-based approaches to the modeling of heat transfer in biological tissues.
 
 ## Mathematical Model
 
@@ -43,10 +43,10 @@ The computational experiments are organized into Jupyter notebooks. Each noteboo
 
 | Notebook | Description |
 |---|---|
-| `femnn_hybrid_bioheat_1d.ipynb` | Description of the experiment, methodology, and objectives. |
-| `nodal_informed_bioheat_1d.ipynb` | Description of the experiment, methodology, and objectives. |
-| `femnn_hybrid_bioheat_2D.ipynb` | Description of the experiment, methodology, and objectives. |
-| `nodal_informed_bioheat_2D.ipynb` | Description of the experiment, methodology, and objectives. |
+| `femnn_hybrid_bioheat_1d.ipynb` | Application of the FEM-NN hybrid baseline model in full tissue domain using the one-dimensional Pennes' bioheat equation for subsequent comparison with the proposed nodal-informed dimensionality reduction. |
+| `nodal_informed_bioheat_1d.ipynb` | Application of the proposed nodal-informed dimensionality reduction focusing on tumoral region of interest. |
+| `femnn_hybrid_bioheat_2D.ipynb` | Application of the baseline FEM-NN hybrid approach in a high dimension Pennes' bioheat model of hyperthermia cancer treatment for comparison with the nodal-informed dimensionality reduction. |
+| `nodal_informed_bioheat_2D.ipynb` | Application of the proposed nodal-informed dimensionality reduction focusing on tumoral region of interest. |
 
 ## Repository Structure
 
@@ -67,17 +67,13 @@ The computational experiments are organized into Jupyter notebooks. Each noteboo
 
 ## Installation
 
-The experiments are implemented in Python and use Jupyter notebooks.
+The experiments are implemented in Python and use Jupyter notebooks in a google colaboratory environment with a Tesla T4 GPU and a Xeon processor. Note that it is necessary to install the FEniCSx library on google colab for use in jupyter notebooks.
 
-To install the required dependencies, run:
-
-```bash
-pip3 install -r requirements.txt
-```
-
-Alternatively, the notebooks can be executed in an environment that provides the required Python packages.
+Alternatively, the notebooks can be executed in an environment that provides the required Python packages as described below.
 
 ## Usage
+
+Although all experiments were perfomed in a google colaboratory environment, it is worth noting that the experiments were also performed locally with a GPU NVIDIA RTX 5060 and a processor Ryzen 7 5700G. 
 
 1. Clone the repository:
 
@@ -101,11 +97,11 @@ Alternatively, the notebooks can be executed in an environment that provides the
 
 4. Open and run the notebooks using Jupyter Notebook, JupyterLab, or another compatible environment.
 
-## Results
+<!-- ## Results
 
 The results obtained from the experiments, including numerical simulations, visualizations, and quantitative analyses, are presented within the corresponding notebooks.
 
-Additional figures and summaries may be included in this section as the experiments evolve.
+Additional figures and summaries may be included in this section as the experiments evolve. -->
 
 ## References
 
