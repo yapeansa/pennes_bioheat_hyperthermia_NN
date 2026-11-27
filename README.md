@@ -11,16 +11,16 @@ The experiments are based on the Pennes bioheat equation, which describes heat t
 The one-dimensional Pennes' bioheat model for the context of microwave hyperthermia cancer treatment is given by the following equation:
 
 $$
-    \begin{cases}
-    &-\dfrac{\partial^{2}u(x)}{\partial x^{2}} + \lambda\,u(x) = q_{0}\,e^{-x/L}, \ 0 \leq x \leq x_d, \\
-    &u(0) = T_s, \ u(x_{d}) = T_{d},
-    \end{cases}
+\begin{cases}
+&-\dfrac{\partial^{2}u(x)}{\partial x^{2}} + \lambda\,u(x) = q_{0}\,e^{-x/L}, \ 0 \leq x \leq x_d, \\
+&u(0) = T_s, \ u(x_{d}) = T_{d},
+\end{cases}
 $$
 
 Here, $x$ is the depth (with $x = 0$ at the skin surface), $u = u' - T_{0}$ is the tissue temperature relative to the arterial blood temperature $T_{0}$, where $u'$ is the tissue temperature, $T_{e}$ is the temperature outside the skin, and $u_{p}(x)$ is the initial temperature profile. The parameters are $\mu = \rho\,C_{p}/k$, where $\rho$, $C_{p}$ and $k$ are the density, specific heat and thermal conductivity of the tissue, and $\lambda = V_{s}/k$, where $V_{s}$ is the product of blood flow rate, mass density and specific heat. The source term is $q_{0} = P_{0}/(kL)$, where $P_{0}$ is the microwave power absorbed per unit surface area and the parameter $L$ characterizes the penetration depth of microwave energy into the tissue and determines the spatial decay rate of the heat source. Finally, $\alpha = h_{c}/k$ describes the surface cooling in the boundary condition, where $h_{c}$ is the heat transfer coefficient for radiative and convective cooling. Also, $x_{d}$ is a specific depth from the skin surface. The simple Dirichlet boundary conditions $T_s$ and $T_d$ can be used because the analytical solution is given as follows:
 
 $$
-    u(x) = \dfrac{q_0}{\lambda - 1/L^{2}}\left\{ e^{-x/L} - \dfrac{1/L + \alpha}{\sqrt{\lambda} + \alpha}\,e^{-\sqrt{\lambda}\,x} \right\} + \dfrac{\alpha\,(T_e - T_0)}{\alpha + \sqrt{\lambda}}\,e^{-\sqrt{\lambda}\,x}.
+u(x) = \dfrac{q_0}{\lambda - 1/L^{2}}\{ e^{-x/L} - \dfrac{1/L + \alpha}{\sqrt{\lambda} + \alpha}\,e^{-\sqrt{\lambda}\,x} \} + \dfrac{\alpha\,(T_e - T_0)}{\alpha + \sqrt{\lambda}}\,e^{-\sqrt{\lambda}\,x}.
 $$
 
 The two-dimensional Pennes' bioheat model for the context of local hyperthermia cancer treatment using magnetic nanoparticles is given by the following equation:
